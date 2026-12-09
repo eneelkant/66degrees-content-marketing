@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paradigm Demo Studio Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to report</a>
+
+  <header class="top">
+    <div class="brand-block">
+      <p class="eyebrow">Research dossier</p>
+      <h1 class="brand">Paradigm Demo Studio</h1>
+      <p class="lede">Evidence-based content and product analysis for future website and marketing work. Distinguishes Studio-observed behavior from claims and illustrative data.</p>
+    </div>
+    <aside class="status-card" aria-label="Research status">
+      <p class="status-label">Status</p>
+      <p class="status-value">Blocked — IAP</p>
+      <p class="status-meta">9 Dec 2026 · Asia/Calcutta (IST)</p>
+      <p class="status-meta">0 workflows reviewed</p>
+    </aside>
+  </header>
+
+  <nav class="toc" aria-label="Report sections">
+    <button type="button" data-section="summary" class="is-active">Summary</button>
+    <button type="button" data-section="pages">Pages</button>
+    <button type="button" data-section="build">Build flow</button>
+    <button type="button" data-section="model">Data model</button>
+    <button type="button" data-section="catalog">Catalog</button>
+    <button type="button" data-section="content">Content</button>
+    <button type="button" data-section="evidence">Evidence</button>
+    <button type="button" data-section="unblock">Unblock</button>
+  </nav>
+
+  <main id="main">
+    <section id="summary" class="panel is-visible" tabindex="-1">
+      <h2>1. Executive summary</h2>
+      <p><strong>Studio evidence so far:</strong> none on product behavior, audiences, workflows, Build-for-a-client, Paradigm OS contents, or demo-generation UX. Authenticated UI did not load.</p>
+      <p><strong>Observed instead:</strong> the target URL is protected by Google Cloud Identity-Aware Proxy. Unauthenticated requests receive HTTP 302 to Google OAuth. This environment’s headed Chrome session has no signed-in Google session and shows the Google Accounts sign-in wall. Credentials were not requested or entered.</p>
+      <p><strong>Marketing implication:</strong> website or marketing copy cannot yet distinguish demonstrable Studio behavior from claims, examples, or illustrative demo data. Incomplete sections below are access gaps, not scope choices.</p>
+      <p class="note">Public 66degrees marketing pages discuss Paradigm° / Paradigm°OS outside this Studio. Those pages were not used to invent Studio findings. See Appendix A in the full markdown report.</p>
+      <dl class="meta-grid">
+        <div><dt>Target</dt><dd><a href="https://pcollab-demo-studio-209524490702.us-central1.run.app/" rel="noreferrer">pcollab-demo-studio…run.app</a></dd></div>
+        <div><dt>Method</dt><dd>Read-only headed browser + HTTP headers</dd></div>
+        <div><dt>Safety</dt><dd>No credentials stored; no Studio mutations</dd></div>
+        <div><dt>Github plugin</dt><dd>Declined by user; not used</dd></div>
+      </dl>
+    </section>
+
+    <section id="pages" class="panel" tabindex="-1" hidden>
+      <h2>2. Page and navigation inventory</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Target</th><th>URL / location</th><th>Access</th><th>Observed</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Studio root</td><td>pcollab-demo-studio…run.app/</td><td><span class="pill danger">Blocked — IAP</span></td><td>Sign-in wall only</td></tr>
+            <tr><td>Clients</td><td>Unknown</td><td><span class="pill muted">Not reached</span></td><td>—</td></tr>
+            <tr><td>Demos</td><td>Unknown</td><td><span class="pill muted">Not reached</span></td><td>—</td></tr>
+            <tr><td>Pitches</td><td>Unknown</td><td><span class="pill muted">Not reached</span></td><td>—</td></tr>
+            <tr><td>Generic library</td><td>Unknown</td><td><span class="pill muted">Not reached</span></td><td>—</td></tr>
+            <tr><td>How it works</td><td>Unknown</td><td><span class="pill muted">Not reached</span></td><td>—</td></tr>
+            <tr><td>Build for a client</td><td>Unknown</td><td><span class="pill muted">Not reached</span></td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Access gap detail</h3>
+      <ul>
+        <li><code>curl -I</code>: HTTP 302; <code>x-goog-iap-generated-response: true</code>; Location → accounts.google.com OAuth.</li>
+        <li>Headed Chrome: Google Accounts sign-in; empty email; “to continue to Google Cloud”.</li>
+        <li>Local Chrome profiles lacked usable cookies for this app.</li>
+        <li>Evidence image: <a href="./evidence/00-iap-sign-in-wall.png">00-iap-sign-in-wall.png</a></li>
+      </ul>
+      <figure class="shot">
+        <img src="./evidence/00-iap-sign-in-wall.png" alt="Google sign-in wall returned instead of Paradigm Demo Studio" width="1200" height="800" loading="lazy" />
+        <figcaption>Sign-in wall captured when opening the Studio URL (not Studio product UI).</figcaption>
+      </figure>
+    </section>
+
+    <section id="build" class="panel" tabindex="-1" hidden>
+      <h2>3. Build-for-client journey map</h2>
+      <p class="banner">Not observed. Flow never entered; no create/publish actions executed.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Entry CTA / starting point</td><td>Not reached</td></tr>
+            <tr><td>Steps, fields, options, validation</td><td>Not reached</td></tr>
+            <tr><td>Industry / client / workflow / department / cluster selection</td><td>Not reached</td></tr>
+            <tr><td>Required vs optional vs inferred vs demo-populated fields</td><td>Not reached</td></tr>
+            <tr><td>Audience / role / pitch / deck / CTA settings</td><td>Not reached</td></tr>
+            <tr><td>Contrast with generic demo path</td><td>Not reached</td></tr>
+            <tr><td>Actions that appear to create/publish/generate</td><td>Not reached</td></tr>
+            <tr><td>Stopping point before create/publish</td><td>N/A</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="model" class="panel" tabindex="-1" hidden>
+      <h2>4. Product and data model</h2>
+      <p>No Studio-sourced product or data-model evidence in this run.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Research question</th><th>Studio evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Catalog → pitch → Workspace demo → Live Discovery → Design and Intake → Gemini Enterprise agent → command center</td><td>Not observed</td></tr>
+            <tr><td>What Paradigm OS contains</td><td>Not observed in Studio</td></tr>
+            <tr><td>User-supplied vs catalog vs demo vs generated data</td><td>Not observed</td></tr>
+            <tr><td>Human review / configuration / approval</td><td>Not observed</td></tr>
+            <tr><td>Integrations / system types / named platforms</td><td>Not observed</td></tr>
+            <tr><td>Limits, caveats, illustrative labels</td><td>Not observed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="catalog" class="panel" tabindex="-1" hidden>
+      <h2>5. Workflow catalog inventory</h2>
+      <div class="stat-row" role="list">
+        <div role="listitem"><span class="stat-n">?</span><span class="stat-l">Studio claimed total</span></div>
+        <div role="listitem"><span class="stat-n">0</span><span class="stat-l">Listed in this run</span></div>
+        <div role="listitem"><span class="stat-n">0</span><span class="stat-l">Reviewed (detail open)</span></div>
+        <div role="listitem"><span class="stat-n">All</span><span class="stat-l">Remaining</span></div>
+      </div>
+      <p>Industries, titles, tiers, outcomes, process steps, agent chains, and system types are unavailable until the authenticated catalog loads. A workflow counts as reviewed only when its detail panel is open and the title matches the catalog entry.</p>
+    </section>
+
+    <section id="content" class="panel" tabindex="-1" hidden>
+      <h2>6. Content implications</h2>
+      <h3>Supported from Studio evidence</h3>
+      <p>None yet. Do not base website or marketing copy on Studio product behavior until an authenticated pass completes.</p>
+      <h3>Open questions for product owner</h3>
+      <ol>
+        <li>Can this research environment be allow-listed for IAP, or can a pre-authenticated browser session be attached without sharing credentials in chat?</li>
+        <li>Which Google identities are authorized for the Demo Studio?</li>
+        <li>Are Clients / Demos / Pitches / Generic library / How it works / Build for a client the complete primary nav?</li>
+        <li>What are the Studio’s displayed workflow and industry counts, and which values are labeled illustrative?</li>
+        <li>Which Build-for-a-client actions create persistent client artifacts vs preview-only states?</li>
+      </ol>
+      <p class="note">Terminology and messaging themes are deferred until Studio text is captured. Public marketing vocabulary must not be treated as Studio UX vocabulary without confirmation.</p>
+    </section>
+
+    <section id="evidence" class="panel" tabindex="-1" hidden>
+      <h2>7. Evidence log</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Context</th><th>Observation</th><th>Source</th></tr></thead>
+          <tbody>
+            <tr><td>E1</td><td>Studio root (HTTP)</td><td>302 to Google OAuth; IAP header present</td><td>curl -I · ~15:48 IST</td></tr>
+            <tr><td>E2</td><td>Studio root (browser)</td><td>Google Accounts sign-in wall; empty email</td><td>evidence/00-iap-sign-in-wall.png</td></tr>
+            <tr><td>E3</td><td>Local browser profiles</td><td>No usable signed-in cookies/session</td><td>Chrome user-data dirs</td></tr>
+            <tr><td>E4</td><td>Research safety</td><td>Credentials not entered; no Studio mutations</td><td>Session policy</td></tr>
+            <tr><td>E5</td><td>Github plugin</td><td>User declined auth; plugin unused</td><td>User message</td></tr>
+            <tr><td>E6</td><td>Cursor GitHub</td><td>No pcollab-demo-studio code hits; org:66degrees not searchable</td><td>cursor-github</td></tr>
+            <tr><td>E7</td><td>Environments</td><td>No Demo Studio environment listed</td><td>list-environments</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Completion vs brief</h3>
+      <ul>
+        <li>Primary nav inspection — incomplete (access blocked)</li>
+        <li>Build-for-client deep dive — incomplete</li>
+        <li>Full workflow catalog — 0 reviewed</li>
+        <li>Paradigm OS / end-to-end flow — incomplete</li>
+        <li>Structured sections 1–7 — present as progress / gap report</li>
+      </ul>
+    </section>
+
+    <section id="unblock" class="panel" tabindex="-1" hidden>
+      <h2>Unblock checklist</h2>
+      <p>Any one of these lets research continue without putting credentials in chat:</p>
+      <ol class="steps">
+        <li>Sign in to an authorized Google account in Chrome on this VM’s display, then ask the agent to resume.</li>
+        <li>Attach a Chrome user-data directory that already contains a valid IAP session.</li>
+        <li>Allow-list this Cloud Agent / environment for the IAP-protected Cloud Run service.</li>
+        <li>Provide an alternate authenticated preview URL that does not require interactive Google login from the agent.</li>
+      </ol>
+      <h3>Resume order after unblock</h3>
+      <ol>
+        <li>Full navigation inventory</li>
+        <li>Build-for-client map (stop before create/publish)</li>
+        <li>Catalog industry-by-industry with detail panels</li>
+        <li>Product / OS evidence pass</li>
+        <li>Replace this progress report with a complete evidence report</li>
+      </ol>
+      <p class="note"><a href="./REPORT.md">Open the full markdown report</a> for appendices and file inventory.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Progress report only · Not product marketing claims · Read-only research session</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
